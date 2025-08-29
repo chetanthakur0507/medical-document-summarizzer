@@ -1,0 +1,30 @@
+{
+  "//": "Lightweight cues and a sample pseudo-document for demo mode",
+  "clinicalKeywords": [
+    "diagnosis",
+    "differential",
+    "laboratory",
+    "imaging",
+    "ECG",
+    "treatment",
+    "contraindication",
+    "follow-up",
+    "dosage",
+    "comorbidity"
+  ],
+  "patientKeywords": ["symptom", "side effect", "risk", "benefit", "improve", "worsen", "diet", "exercise", "warning"],
+  "sampleDocument": [
+    {
+      "page": 1,
+      "text": "Patient presents with chest pain radiating to the left arm. Vital signs show elevated blood pressure and mild tachycardia. ECG demonstrates ST-segment changes. Immediate management includes aspirin administration and ECG monitoring."
+    },
+    {
+      "page": 2,
+      "text": "Laboratory results reveal elevated troponin levels consistent with myocardial infarction. Imaging via echocardiogram shows mild left ventricular dysfunction. Initiate beta-blocker therapy unless contraindicated."
+    },
+    {
+      "page": 3,
+      "text": "Patient counseling should include medication adherence, recognizing warning signs, and lifestyle changes such as diet and exercise. Follow-up scheduled in one week with cardiology. Potential side effects of medications include fatigue and dizziness."
+    }
+  ]
+}
